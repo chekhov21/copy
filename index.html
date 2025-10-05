@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chekhov21 - Bosmaxona xizmati</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1b1b1b;
+      color: #fff;
+      padding: 20px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .service {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+    }
+
+    .service h3 {
+      margin-bottom: 10px;
+      color: #1b1b1b;
+    }
+
+    footer {
+      background: #1b1b1b;
+      color: #ccc;
+      text-align: center;
+      padding: 30px 10px;
+      font-size: 0.9rem;
+    }
+
+    .contact {
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .contact p {
+      margin-bottom: 10px;
+    }
+
+    .contact strong {
+      color: #000;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+      }
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chekhov21</h1>
+    <nav>
+      <a href="#xizmatlar">Xizmatlar</a>
+      <a href="#aloqa">Aloqa</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Sifatli bosma xizmatlar markazi</h2>
+    <p>Chekhov21 – sizning ishonchli bosmaxonangiz. Vizitka, banner, katalog, kitob va boshqa turdagi mahsulotlar bosib beramiz.</p>
+  </section>
+
+  <section id="xizmatlar" class="section">
+    <h2>Bizning xizmatlar</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Vizitka bosish</h3>
+        <p>Har xil dizayn, format va materiallarda professional vizitkalar tayyorlaymiz.</p>
+      </div>
+      <div class="service">
+        <h3>Banner va plakat</h3>
+        <p>Katta formatdagi bosma reklama mahsulotlarini yuqori sifatda chop etamiz.</p>
+      </div>
+      <div class="service">
+        <h3>Kitob bosish</h3>
+        <p>Muqovali, matnli va rasmlar bilan bezatilgan kitoblarni bosib chiqamiz.</p>
+      </div>
+      <div class="service">
+        <h3>Katalog va buklet</h3>
+        <p>Reklama va taqdimot materiallari uchun katalog va bukletlar tayyorlaymiz.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="aloqa" class="section">
+    <h2>Aloqa uchun</h2>
+    <div class="contact">
+      <p><strong>Manzil:</strong> Toshkent shahri, Chexov ko‘chasi, 21-uy</p>
+      <p><strong>Telefon:</strong> +998 90 123 45 67</p>
+      <p><strong>Email:</strong> info@chekhov21.uz</p>
+      <p><strong>Ish vaqti:</strong> Dushanba–Shanba, 9:00–19:00</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Chekhov21. Barcha huquqlar himoyalangan.</p>
+  </footer>
+</body>
+</html>
